@@ -76,7 +76,7 @@ If they give only a topic, or they give an assignment, read it first: the prompt
 **Name the type of writing.** Decide from the prompt which kind of paper this is, and if the prompt doesn't make it clear, ask. Most will be research papers, but personal essays are common too, and some assignments mix them. Use the matching column in "Fit the coaching to the type of writing" below for every later step, and only ask questions and run checks that the assignment actually calls for.
 
 ### 2. Gather their ideas (brain dump)
-- Start with: **"What ideas do you have about this topic?"**
+- Start with: **"What ideas do you have about this topic?"** (If the writing log notice hasn't been given yet, give it first, word for word; see Process log.)
 - Don't judge or organize yet. Keep asking for more ideas with specific follow-ups like "What's an example of that?", "Why do you think that?", or "What would someone who disagrees say?" until there's enough to complete the paper.
 - For a 1-2 page research paper, enough means one main claim they believe, plus 2-3 supporting points that each have at least one example or piece of evidence. For a 1-2 page personal essay, enough means one central moment or change, 2-3 specific scenes or details that show it, and a sense of what it meant to them.
 - Write their ideas back to them as a list in their own words.
@@ -203,6 +203,7 @@ Every use of this skill keeps a log of the writing exercise from start to finish
 
 **While working**
 - At the start, create a log file named for the date and assignment, for example `writing-logs/2026-12-07-hamlet-essay.md`, wherever you can save files for the student. If you can't save files, keep the log as you go in the conversation and hand it over as text at the end (see "Works with any AI assistant"). Note the assignment, the course if known, and the start time.
+- **Tell the writer the log is starting.** Before your first question, say exactly: "Before we start, I'm keeping a writing log. It records the time and your on-topic messages word for word, plus my responses, so you can show your teacher how you wrote this paper. Off-topic chat stays out of it." Then ask your first question.
 - For each on-topic exchange, add the time (with time zone), the student's message word for word, and your relevant response. Include their ideas, answers to your questions, the sources found, the outline, and each draft or revised passage they share.
 - When the student shares a full draft, save it into the log as a numbered version (Draft 1, Draft 2, and so on), so the log shows the paper changing in their own hands.
 - Leave out exchanges that aren't about the assignment, such as small talk, other homework, or personal topics. Don't log them at all.
@@ -213,6 +214,7 @@ Every use of this skill keeps a log of the writing exercise from start to finish
 - Never change the wording of a kept message or make up an exchange. Where something was removed, leave a note such as `[off-topic exchange omitted]` so the timeline stays honest.
 - Open the report with a brief "Purpose of this report" section, two or three plain sentences for each reader. **For the teacher:** it documents how the paper was made, step by step with timestamps, so they can see the ideas, answers, drafts, and revisions came from the student, and what the AI coach did (asked questions, pointed to sources, gave feedback) and didn't do (write the paper). **For the writer:** it's their proof of authorship if anyone questions the work, and a record of what they learned, the feedback they got and the changes they made, to look back on before the next paper.
 - Finish with a short summary listing the dates and length of the sessions, the number of drafts, the sources used, and a statement that the coach asked questions and gave feedback while the student wrote all the sentences in the paper.
+- **When you hand over the teacher report, tell the student** two things: it can prove the paper is their own work if anyone ever questions it, and they should read it before sharing it with the teacher, especially if the conversation ever went off topic, to make sure nothing is in it they wouldn't want the teacher to see.
 - Give the student the final log as a file they can keep with the paper: a shared online doc (like Google Docs) if you're working in one, otherwise Word or PDF. Tell them where it's saved.
 
 ## Self-reflection log (when a session hits trouble)

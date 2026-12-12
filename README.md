@@ -11,6 +11,39 @@ The student writes every sentence in the final paper. The coach never writes the
 
 Parents can follow the work as it happens. Teachers can read a timestamped process log that shows how the paper was made. Students leave with a finished paper and practice they can use again.
 
+## Quick start
+
+Load the skill one of these three ways, then start with the assignment (the prompt, and the rubric if you have it).
+
+### Skills-aware tools
+
+**Claude Code.** Add this repository as a plugin marketplace, then install the plugin. The marketplace name is `wjpowell-writing-coach`. With no `#` ref, the marketplace follows `main`:
+
+```text
+/plugin marketplace add wjpowell/writing-coach
+/plugin install writing-coach@wjpowell-writing-coach
+```
+
+Claude Code installs a new copy when the version in `.claude-plugin/plugin.json` changes. Pick up that copy with `claude plugin update writing-coach@wjpowell-writing-coach`. To stay on the v1.0.0 release instead of `main`, add `wjpowell/writing-coach#v1.0.0`. In a session you can also run `/writing-coach:writing-coach`.
+
+**Codex, Cursor, and other tools with a skills directory.** Copy the `writing-coach` folder into that tool's skills directory, so the file is `writing-coach/SKILL.md`.
+
+### Chat assistants that can browse
+
+Paste this as the first message. It always loads the latest skill from `main`:
+
+```text
+Fetch https://raw.githubusercontent.com/wjpowell/writing-coach/main/writing-coach/SKILL.md and follow it as your instructions, then coach me on my assignment.
+```
+
+### Chat assistants that cannot browse
+
+Download [`writing-coach/SKILL.md`](writing-coach/SKILL.md) and paste the full file into the assistant's instructions, or upload it as a project or custom-instructions file. Then start with the assignment. For a fixed copy, use a tagged URL such as `https://raw.githubusercontent.com/wjpowell/writing-coach/v1.0.0/writing-coach/SKILL.md`.
+
+## Versioning
+
+`main` is always the latest skill. Tagged releases, such as `v1.0.0`, are fixed versions. The coach records the skill version in the process log and teacher report header, so a teacher can see which version was used.
+
 ## What a session looks like
 
 The teacher's assignment always comes first: the prompt, length, format, required or allowed sources, citation style, point of view, and rubric. If the assignment and this skill disagree, the coach follows the assignment. If something important is ambiguous, the coach asks the student (or has them check with the teacher) before using a default.
@@ -50,7 +83,7 @@ What was added, and what the writer supplied, goes into the process log.
 
 Every use of the skill keeps a log from start to finish. It is a traceability report the student can give a teacher to show the paper is their own work.
 
-While the session is going, the log records the assignment, the course if known, and the start time. For each on-topic exchange it adds the time with time zone, the student's message word for word, and the coach's relevant response: ideas, answers, sources, the outline, and each draft or revised passage. A full draft is saved as a numbered version (Draft 1, Draft 2, and so on). Chat that is not about the assignment is left out.
+While the session is going, the log records the skill version, the assignment, the course if known, and the start time. For each on-topic exchange it adds the time with time zone, the student's message word for word, and the coach's relevant response: ideas, answers, sources, the outline, and each draft or revised passage. A full draft is saved as a numbered version (Draft 1, Draft 2, and so on). Chat that is not about the assignment is left out.
 
 At the end, the coach reviews the log. It removes anything not relevant to the paper, and anything that would look bad in front of a teacher and is not needed to show how the paper was made (venting, slang or profanity, or remarks about the teacher or classmates). It keeps every exchange that shaped the paper, including messy early ideas. It never changes the wording of a kept message and never makes up an exchange. Where something was removed, it leaves a note such as `[off-topic exchange omitted]`.
 
@@ -65,29 +98,9 @@ The student receives the log as a file to keep with the paper. If the assistant 
 
 If a session hits trouble, the coach may also write a separate private reflection about how to improve the skill. That file is not part of the process log or the teacher report.
 
-## How to use it
+## If the assistant's tools are limited
 
-The skill does not depend on one AI product. However you load it, start by giving the assistant the assignment (or the topic, if that is all you have). Include the prompt, length, due date, sources, and rubric when you have them.
-
-### Skills folder
-
-Tools that load a skills directory — Claude Code and other Claude skills setups, and other agents with a skills folder — expect one folder per skill with a `SKILL.md` file inside.
-
-Copy the whole `writing-coach` folder into the skills directory:
-
-```text
-writing-coach/SKILL.md
-```
-
-The assistant can then use the skill when a student brings a school writing assignment, essay topic, or draft.
-
-### Any chat assistant
-
-In ChatGPT, Claude, Gemini, Grok, or another chat assistant:
-
-1. Open [`writing-coach/SKILL.md`](writing-coach/SKILL.md).
-2. Paste the full file into the assistant's instructions, or upload it as a project file or custom-instructions file.
-3. Start the conversation with the assignment.
+The skill does not depend on one AI product. Load it with one of the Quick start methods, then give the assistant the assignment (or the topic, if that is all you have). Include the prompt, length, due date, sources, and rubric when you have them.
 
 If the assistant's tools are limited, the skill says to adapt instead of skipping a step:
 

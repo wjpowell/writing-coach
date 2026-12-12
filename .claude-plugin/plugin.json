@@ -1,0 +1,15 @@
+{
+  "name": "writing-coach",
+  "displayName": "Writing Coach",
+  "version": "1.0.0",
+  "description": "Coaches a student from a school writing assignment to a finished paper. Teaches writing, never writes the paper, and keeps a timestamped process log a teacher can read.",
+  "author": {
+    "name": "William J. Powell",
+    "url": "https://github.com/wjpowell"
+  },
+  "homepage": "https://github.com/wjpowell/writing-coach",
+  "repository": "https://github.com/wjpowell/writing-coach",
+  "license": "MIT",
+  "keywords": ["writing", "education", "student", "essay"],
+  "skills": ["./writing-coach"]
+}
